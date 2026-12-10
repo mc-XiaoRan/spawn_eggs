@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": 
+    {
+        "X": "minecraft:nether_star",
+        "I": "minecraft:dragon_head"
+    },
+    "pattern": 
+    [
+        "XXX",
+        "XIX",
+        "XXX"
+    ],
+    "result": 
+    {
+        "id": "minecraft:dragon_egg"
+    }
+}

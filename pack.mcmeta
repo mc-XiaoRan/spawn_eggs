@@ -1,0 +1,60 @@
+{
+    "pack": 
+    {
+        "description": "增加了刷怪蛋的合成配方",
+        "min_format": 71,
+        "max_format": 129,
+        "pack_format": 71,
+        "supported_formats": 
+        {
+            "max_inclusive": 129,
+            "min_inclusive": 71
+        }
+    },
+    "overlays": 
+    {
+        "entries": 
+        [
+            {
+                "directory": "26-4",
+                "max_format": 129,
+                "min_format": 129,
+                "formats": 
+                {
+                    "max_inclusive": 129,
+                    "min_inclusive": 129
+                }
+            },
+            {
+                "directory": "1-21-11",
+                "min_format": [94, 1],
+                "max_format": 129,
+                "formats": 
+                {
+                    "max_inclusive": 129,
+                    "min_inclusive": 94
+                }
+            },
+            {
+                "directory": "1-21-9",
+                "min_format": 88,
+                "max_format": 129,
+                "formats": 
+                {
+                    "max_inclusive": 129,
+                    "min_inclusive": 88
+                }
+            },
+            {
+                "directory": "1-21-6",
+                "formats": 
+                {
+                    "max_inclusive": 129,
+                    "min_inclusive": 80
+                },
+                "max_format": 129,
+                "min_format": 80
+            }
+        ]
+    }
+}

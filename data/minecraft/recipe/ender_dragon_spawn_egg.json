@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": 
+    {
+        "X": "minecraft:nether_star",
+        "I": "minecraft:dragon_head",
+        "L": "#minecraft:eggs",
+        "#": "minecraft:dragon_egg"
+    },
+    "pattern": 
+    [
+        "LIL",
+        "IXI",
+        "L#L"
+    ],
+    "result": 
+    {
+        "id": "minecraft:ender_dragon_spawn_egg",
+        "count": 1
+    }
+}

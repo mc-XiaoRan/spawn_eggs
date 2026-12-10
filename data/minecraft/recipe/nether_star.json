@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": 
+    {
+        "X": "minecraft:brick",
+        "I": "minecraft:white_dye"
+    },
+    "pattern": 
+    [
+        " I ",
+        "IXI",
+        " I "
+    ],
+    "result": 
+    {
+        "id": "minecraft:nether_star",
+        "count": 1
+    }
+}
