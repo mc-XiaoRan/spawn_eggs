@@ -57,4 +57,5 @@ MIT。
 ## Links / 链接
 
 - Modrinth: https://modrinth.com/datapack/spawn_eggs_recipe
+- CurseForge: https://www.curseforge.com/minecraft/data-packs/spawn-eggs-recipe
 - GitHub: https://github.com/mc-XiaoRan
